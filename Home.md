@@ -15,3 +15,5 @@ Also tested this with some sample code and results matched the same. Isolate rec
 **Stress test** 
 
 Around 1,00,000 events were sent to isolate in paused state with 20ms delay between each event, isolate queued all the events without errors and processed once resumed even after 33min(total delay between events)
+
+@Ashok how exactly did you confirm that all the queued events were processed after the pause was over. 
